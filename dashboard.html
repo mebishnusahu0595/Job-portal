@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your Hurry Bloom Dashboard - Manage your profile, resume and applications">
+    <title>Dashboard - Hurry Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                <span>Hurry<span class="highlight">Bloom</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Browse Jobs</a>
+                <a href="helpdesk.html">Helpdesk</a>
+                <a href="experts.html">Experts</a>
+            </div>
+            <div class="nav-user" id="userMenu">
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User"
+                            class="user-avatar" id="userAvatar">
+                        <span id="userName">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user"></i> Profile</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar glass-card">
+            <nav class="sidebar-nav">
+                <a href="#overview" class="active" data-section="overview"><i class="fas fa-home"></i> Overview</a>
+                <a href="#resume" data-section="resume"><i class="fas fa-file-upload"></i> Resume</a>
+                <a href="#applications" data-section="applications"><i class="fas fa-file-alt"></i> Applications</a>
+                <a href="#saved" data-section="saved"><i class="fas fa-heart"></i> Saved Jobs</a>
+                <a href="#video" data-section="video"><i class="fas fa-video"></i> Video Call</a>
+                <a href="experts.html"><i class="fas fa-user-tie"></i> Talk to Expert</a>
+                <a href="helpdesk.html"><i class="fas fa-headset"></i> Helpdesk</a>
+                <a href="profile.html"><i class="fas fa-cog"></i> Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <!-- Overview Section -->
+            <section id="overview" class="dashboard-section active">
+                <div class="dashboard-header">
+                    <h1>Welcome, <span id="welcomeName">User</span>! 👋</h1>
+                    <a href="jobs.html" class="btn btn-primary"><i class="fas fa-search"></i> Browse Jobs</a>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card glass-card">
+                        <div class="icon"><i class="fas fa-file-alt"></i></div>
+                        <h3 id="applicationsCount">0</h3>
+                        <p>Applications</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="icon" style="background: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);"><i
+                                class="fas fa-eye"></i></div>
+                        <h3 id="viewsCount">125</h3>
+                        <p>Profile Views</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="icon" style="background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);"><i
+                                class="fas fa-heart"></i></div>
+                        <h3 id="savedCount">0</h3>
+                        <p>Saved Jobs</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="icon" style="background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);"><i
+                                class="fas fa-bell"></i></div>
+                        <h3 id="alertsCount">3</h3>
+                        <p>Job Alerts</p>
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 24px;">
+                    <div class="glass-card" style="padding: 24px;">
+                        <h2 style="margin-bottom: 20px;">Recent Applications</h2>
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Job Title</th>
+                                        <th>Company</th>
+                                        <th>Status</th>
+                                        <th>Applied</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="recentApplications">
+                                    <tr>
+                                        <td colspan="4"
+                                            style="text-align: center; color: var(--text-muted); padding: 40px;">No
+                                            applications yet. Start applying!</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="glass-card" style="padding: 24px;">
+                        <h2 style="margin-bottom: 20px;">Quick Actions</h2>
+                        <div style="display: flex; flex-direction: column; gap: 12px;">
+                            <a href="#resume" class="btn btn-outline" onclick="showSection('resume')"><i
+                                    class="fas fa-upload"></i> Upload Resume</a>
+                            <a href="jobs.html" class="btn btn-outline"><i class="fas fa-search"></i> Search Jobs</a>
+                            <a href="experts.html" class="btn btn-outline"><i class="fas fa-user-tie"></i> Talk to
+                                Expert</a>
+                            <a href="#video" class="btn btn-outline" onclick="showSection('video')"><i
+                                    class="fas fa-video"></i> Video Interview</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resume Section -->
+            <section id="resume" class="dashboard-section">
+                <div class="dashboard-header">
+                    <h1>Resume Upload</h1>
+                </div>
+                <div class="glass-card" style="padding: 32px;">
+                    <div class="upload-zone" id="uploadZone">
+                        <input type="file" id="resumeInput" accept=".pdf,.doc,.docx" style="display: none;">
+                        <div class="upload-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                        <h3>Drag & Drop your resume here</h3>
+                        <p>Supports PDF, DOC, DOCX (Max 5MB)</p>
+                        <button class="btn btn-primary" onclick="document.getElementById('resumeInput').click()">
+                            <i class="fas fa-folder-open"></i> Browse Files
+                        </button>
+                    </div>
+                    <div id="uploadedResume" style="display: none; margin-top: 24px;">
+                        <div class="alert alert-success">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Resume uploaded successfully!</span>
+                        </div>
+                        <div
+                            style="display: flex; align-items: center; gap: 16px; padding: 20px; background: var(--bg-glass); border-radius: var(--radius-md); margin-top: 16px;">
+                            <i class="fas fa-file-pdf" style="font-size: 40px; color: #ef4444;"></i>
+                            <div style="flex: 1;">
+                                <h4 id="resumeFileName">resume.pdf</h4>
+                                <p style="color: var(--text-muted); font-size: 14px;" id="resumeFileSize">1.2 MB</p>
+                            </div>
+                            <button class="btn btn-outline" onclick="deleteResume()"><i
+                                    class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Applications Section -->
+            <section id="applications" class="dashboard-section">
+                <div class="dashboard-header">
+                    <h1>My Applications</h1>
+                </div>
+                <div class="glass-card" style="padding: 24px;">
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Job Title</th>
+                                    <th>Company</th>
+                                    <th>Location</th>
+                                    <th>Applied Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="allApplications">
+                                <tr>
+                                    <td colspan="5"
+                                        style="text-align: center; color: var(--text-muted); padding: 60px;">
+                                        <i class="fas fa-inbox"
+                                            style="font-size: 48px; margin-bottom: 16px; display: block;"></i>
+                                        No applications yet. <a href="jobs.html" style="color: var(--primary);">Start
+                                            exploring jobs!</a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Saved Jobs Section -->
+            <section id="saved" class="dashboard-section">
+                <div class="dashboard-header">
+                    <h1>Saved Jobs</h1>
+                </div>
+                <div class="jobs-grid" id="savedJobsGrid">
+                    <div class="glass-card" style="padding: 60px; text-align: center; grid-column: 1 / -1;">
+                        <i class="fas fa-heart"
+                            style="font-size: 48px; color: var(--text-muted); margin-bottom: 16px;"></i>
+                        <h3>No saved jobs yet</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">Save jobs you're interested in for
+                            later</p>
+                        <a href="jobs.html" class="btn btn-primary"><i class="fas fa-search"></i> Browse Jobs</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Call Section -->
+            <section id="video" class="dashboard-section">
+                <div class="dashboard-header">
+                    <h1>Video Interview</h1>
+                </div>
+                <div class="glass-card" style="padding: 32px;">
+                    <div style="text-align: center; padding: 60px 0;">
+                        <div
+                            style="width: 120px; height: 120px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+                            <i class="fas fa-video" style="font-size: 48px; color: white;"></i>
+                        </div>
+                        <h2>Ready for Video Interview?</h2>
+                        <p style="color: var(--text-muted); max-width: 500px; margin: 16px auto 32px;">
+                            Connect directly with employers through our built-in video call feature. Make sure your
+                            camera and microphone are working properly.
+                        </p>
+                        <div style="display: flex; gap: 16px; justify-content: center;">
+                            <button class="btn btn-primary btn-lg" id="startVideoBtn">
+                                <i class="fas fa-video"></i> Start Video Call
+                            </button>
+                            <button class="btn btn-outline btn-lg" id="testSetupBtn">
+                                <i class="fas fa-cog"></i> Test Setup
+                            </button>
+                        </div>
+                    </div>
+                    <div id="videoContainer" style="display: none;">
+                        <div class="video-container">
+                            <div class="main-video glass-card">
+                                <video id="localVideo" autoplay muted playsinline></video>
+                                <div class="video-controls">
+                                    <button class="control-btn" id="toggleMic"><i
+                                            class="fas fa-microphone"></i></button>
+                                    <button class="control-btn" id="toggleCamera"><i class="fas fa-video"></i></button>
+                                    <button class="control-btn" id="shareScreen"><i class="fas fa-desktop"></i></button>
+                                    <button class="control-btn end-call" id="endCall"><i
+                                            class="fas fa-phone-slash"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Dashboard functionality
+        const sections = document.querySelectorAll('.dashboard-section');
+        const sidebarLinks = document.querySelectorAll('.sidebar-nav a[data-section]');
+
+        function showSection(sectionId) {
+            sections.forEach(s => s.classList.remove('active'));
+            sidebarLinks.forEach(l => l.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+            document.querySelector(`[data-section="${sectionId}"]`)?.classList.add('active');
+        }
+
+        sidebarLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                const section = link.dataset.section;
+                if (section) {
+                    e.preventDefault();
+                    showSection(section);
+                    window.location.hash = section;
+                }
+            });
+        });
+
+        // Check hash on load
+        if (window.location.hash) {
+            const section = window.location.hash.substring(1);
+            if (document.getElementById(section)) {
+                showSection(section);
+            }
+        }
+
+        // Update user info
+        document.addEventListener('DOMContentLoaded', () => {
+            const user = JSON.parse(localStorage.getItem('user') || '{}');
+            if (user.name) {
+                document.getElementById('userName').textContent = user.name;
+                document.getElementById('welcomeName').textContent = user.name.split(' ')[0];
+                document.getElementById('userAvatar').src = `https://ui-avatars.com/api/?name=${encodeURIComponent(user.name)}&background=6366f1&color=fff`;
+            }
+
+            // Check auth
+            if (!localStorage.getItem('token')) {
+                window.location.href = 'login.html';
+            }
+        });
+
+        // Resume upload
+        const uploadZone = document.getElementById('uploadZone');
+        const resumeInput = document.getElementById('resumeInput');
+
+        uploadZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadZone.classList.add('dragover');
+        });
+
+        uploadZone.addEventListener('dragleave', () => {
+            uploadZone.classList.remove('dragover');
+        });
+
+        uploadZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadZone.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length) handleResumeUpload(files[0]);
+        });
+
+        resumeInput.addEventListener('change', (e) => {
+            if (e.target.files.length) handleResumeUpload(e.target.files[0]);
+        });
+
+        function handleResumeUpload(file) {
+            const validTypes = ['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+            if (!validTypes.includes(file.type)) {
+                alert('Please upload PDF or DOC file');
+                return;
+            }
+            if (file.size > 5 * 1024 * 1024) {
+                alert('File size must be less than 5MB');
+                return;
+            }
+
+            document.getElementById('resumeFileName').textContent = file.name;
+            document.getElementById('resumeFileSize').textContent = (file.size / (1024 * 1024)).toFixed(2) + ' MB';
+            document.getElementById('uploadZone').style.display = 'none';
+            document.getElementById('uploadedResume').style.display = 'block';
+            localStorage.setItem('resume', JSON.stringify({ name: file.name, size: file.size }));
+        }
+
+        function deleteResume() {
+            document.getElementById('uploadZone').style.display = 'block';
+            document.getElementById('uploadedResume').style.display = 'none';
+            localStorage.removeItem('resume');
+        }
+
+        // Check for existing resume
+        const savedResume = localStorage.getItem('resume');
+        if (savedResume) {
+            const resume = JSON.parse(savedResume);
+            document.getElementById('resumeFileName').textContent = resume.name;
+            document.getElementById('resumeFileSize').textContent = (resume.size / (1024 * 1024)).toFixed(2) + ' MB';
+            document.getElementById('uploadZone').style.display = 'none';
+            document.getElementById('uploadedResume').style.display = 'block';
+        }
+
+        // Video call
+        document.getElementById('startVideoBtn').addEventListener('click', async () => {
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+                document.getElementById('localVideo').srcObject = stream;
+                document.querySelector('#video .dashboard-header + .glass-card > div:first-child').style.display = 'none';
+                document.getElementById('videoContainer').style.display = 'block';
+            } catch (err) {
+                alert('Please allow camera and microphone access');
+            }
+        });
+
+        document.getElementById('endCall')?.addEventListener('click', () => {
+            const video = document.getElementById('localVideo');
+            if (video.srcObject) {
+                video.srcObject.getTracks().forEach(track => track.stop());
+            }
+            document.querySelector('#video .dashboard-header + .glass-card > div:first-child').style.display = 'block';
+            document.getElementById('videoContainer').style.display = 'none';
+        });
+
+        // Logout
+        document.getElementById('logoutBtn').addEventListener('click', (e) => {
+            e.preventDefault();
+            localStorage.removeItem('token');
+            localStorage.removeItem('user');
+            window.location.href = 'index.html';
+        });
+
+        // Add section display style
+        const style = document.createElement('style');
+        style.textContent = '.dashboard-section { display: none; } .dashboard-section.active { display: block; }';
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>

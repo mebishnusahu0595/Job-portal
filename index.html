@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hurry Bloom - Find your dream job. Upload resume, explore opportunities, connect with experts.">
+    <title>Hurry Bloom - Find Your Dream Job</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                <span>Hurry<span class="highlight">Bloom</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="jobs.html">Browse Jobs</a>
+                <a href="categories.html">Categories</a>
+                <a href="helpdesk.html">Helpdesk</a>
+                <a href="experts.html">Talk to Expert</a>
+            </div>
+            <div class="nav-auth" id="authButtons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="nav-user" id="userMenu" style="display: none;">
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User"
+                            class="user-avatar">
+                        <span id="userName">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                        <a href="profile.html"><i class="fas fa-user"></i> Profile</a>
+                        <a href="my-applications.html"><i class="fas fa-file-alt"></i> My Applications</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="index.html" class="active">Home</a>
+            <a href="jobs.html">Browse Jobs</a>
+            <a href="categories.html">Categories</a>
+            <a href="helpdesk.html">Helpdesk</a>
+            <a href="experts.html">Talk to Expert</a>
+            <div class="mobile-auth">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-rocket"></i>
+                    <span>#1 Job Portal in India</span>
+                </div>
+                <h1>Find Your <span class="gradient-text">Dream Job</span> Today</h1>
+                <p>Connect with top employers, upload your resume, and get hired faster. Join thousands of professionals
+                    who found their perfect career.</p>
+
+                <!-- Search Box -->
+                <div class="hero-search">
+                    <div class="search-box glass-card">
+                        <div class="search-field">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Job title, keywords..." id="searchKeyword">
+                        </div>
+                        <div class="search-divider"></div>
+                        <div class="search-field">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" placeholder="Location" id="searchLocation">
+                        </div>
+                        <div class="search-divider"></div>
+                        <div class="search-field">
+                            <i class="fas fa-rupee-sign"></i>
+                            <select id="searchSalary">
+                                <option value="">Salary Range</option>
+                                <option value="0-3">0 - 3 LPA</option>
+                                <option value="3-6">3 - 6 LPA</option>
+                                <option value="6-10">6 - 10 LPA</option>
+                                <option value="10-15">10 - 15 LPA</option>
+                                <option value="15+">15+ LPA</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary search-btn" id="searchBtn">
+                            <i class="fas fa-search"></i>
+                            <span>Search</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Active Jobs</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Companies</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100K+</span>
+                        <span class="stat-label">Job Seekers</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Resume Uploaded!</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-building"></i>
+                        <span>5 New Matches</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-video"></i>
+                        <span>Interview Scheduled</span>
+                    </div>
+                    <!-- Inline SVG Illustration for Job Search -->
+                    <svg class="hero-illustration" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Background Circle -->
+                        <circle cx="250" cy="200" r="150" fill="url(#bg-gradient)" opacity="0.1" />
+
+                        <!-- Desk -->
+                        <rect x="100" y="280" width="300" height="15" rx="5" fill="#6366f1" />
+                        <rect x="130" y="295" width="20" height="60" fill="#4f46e5" />
+                        <rect x="350" y="295" width="20" height="60" fill="#4f46e5" />
+
+                        <!-- Laptop -->
+                        <rect x="150" y="220" width="150" height="100" rx="8" fill="#1e293b" />
+                        <rect x="160" y="230" width="130" height="80" rx="4" fill="#0f172a" />
+                        <!-- Screen content -->
+                        <rect x="170" y="240" width="50" height="6" rx="2" fill="#6366f1" />
+                        <rect x="170" y="252" width="80" height="4" rx="2" fill="#475569" />
+                        <rect x="170" y="262" width="60" height="4" rx="2" fill="#475569" />
+                        <rect x="170" y="272" width="70" height="4" rx="2" fill="#475569" />
+                        <rect x="170" y="285" width="40" height="15" rx="3" fill="#22c55e" />
+
+                        <!-- Laptop base -->
+                        <path d="M140 320 L160 280 H290 L310 320 Z" fill="#334155" />
+
+                        <!-- Person Body -->
+                        <ellipse cx="360" cy="250" rx="30" ry="40" fill="#6366f1" />
+
+                        <!-- Person Head -->
+                        <circle cx="360" cy="180" r="35" fill="#f1c27d" />
+
+                        <!-- Hair -->
+                        <path d="M325 165 Q330 130 360 125 Q390 130 395 165" fill="#1e293b" />
+
+                        <!-- Eyes -->
+                        <circle cx="350" cy="180" r="4" fill="#1e293b" />
+                        <circle cx="370" cy="180" r="4" fill="#1e293b" />
+
+                        <!-- Smile -->
+                        <path d="M350 195 Q360 205 370 195" stroke="#1e293b" stroke-width="2" fill="none" />
+
+                        <!-- Arms -->
+                        <path d="M330 250 Q300 250 280 260" stroke="#f1c27d" stroke-width="15" stroke-linecap="round" />
+                        <path d="M390 250 Q410 280 400 300" stroke="#f1c27d" stroke-width="15" stroke-linecap="round" />
+
+                        <!-- Coffee Cup -->
+                        <rect x="80" y="255" width="30" height="25" rx="3" fill="#f8fafc" />
+                        <path d="M110 262 Q125 262 125 270 Q125 278 110 278" stroke="#f8fafc" stroke-width="4"
+                            fill="none" />
+                        <path d="M85 255 Q95 248 105 255" stroke="#94a3b8" stroke-width="2" fill="none" />
+
+                        <!-- Floating Elements -->
+                        <circle cx="420" cy="120" r="20" fill="#22c55e" opacity="0.8" />
+                        <text x="420" y="127" text-anchor="middle" fill="white" font-size="20">✓</text>
+
+                        <circle cx="80" cy="150" r="15" fill="#f43f5e" opacity="0.8" />
+                        <text x="80" y="156" text-anchor="middle" fill="white" font-size="14">♥</text>
+
+                        <!-- Documents floating -->
+                        <g transform="rotate(-15 450 200)">
+                            <rect x="420" y="180" width="40" height="50" rx="3" fill="white" />
+                            <rect x="426" y="190" width="28" height="3" fill="#6366f1" />
+                            <rect x="426" y="198" width="20" height="2" fill="#94a3b8" />
+                            <rect x="426" y="204" width="25" height="2" fill="#94a3b8" />
+                            <rect x="426" y="210" width="18" height="2" fill="#94a3b8" />
+                        </g>
+
+                        <!-- Gradient Definitions -->
+                        <defs>
+                            <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#6366f1" />
+                                <stop offset="100%" stop-color="#a855f7" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Features</span>
+                <h2>Everything You Need to <span class="gradient-text">Get Hired</span></h2>
+                <p>Powerful tools and features to help you land your dream job faster</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-card">
+                    <div class="feature-icon gradient-bg">
+                        <i class="fas fa-file-upload"></i>
+                    </div>
+                    <h3>Resume Upload</h3>
+                    <p>Upload your resume and let employers find you. Our AI matches you with the best opportunities.
+                    </p>
+                    <a href="dashboard.html#resume" class="feature-link">Upload Resume <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon gradient-bg">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <h3>Multiple Job Types</h3>
+                    <p>Full-time, Part-time, Remote, Internship, Contract - find the work style that suits you.</p>
+                    <a href="categories.html" class="feature-link">Explore Types <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon gradient-bg">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Freshers & Experienced</h3>
+                    <p>Whether you're just starting or have years of experience, we have opportunities for everyone.</p>
+                    <a href="jobs.html?experience=all" class="feature-link">Find Jobs <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon gradient-bg">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Helpdesk</h3>
+                    <p>Got questions? Our support team is available round the clock to assist you.</p>
+                    <a href="helpdesk.html" class="feature-link">Get Help <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon gradient-bg">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Interview</h3>
+                    <p>Direct video calls with employers for seamless interview experience from anywhere.</p>
+                    <a href="dashboard.html#video" class="feature-link">Start Video Call <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon gradient-bg">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Expert Consultation</h3>
+                    <p>Book sessions with career experts for resume review, mock interviews, and career guidance.</p>
+                    <a href="experts.html" class="feature-link">Talk to Expert <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Categories</span>
+                <h2>Browse by <span class="gradient-text">Industry</span></h2>
+                <p>Explore opportunities across various industries and sectors</p>
+            </div>
+            <div class="categories-grid">
+                <a href="jobs.html?category=it" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h4>IT & Software</h4>
+                    <span class="job-count">12,500+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=marketing" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h4>Marketing</h4>
+                    <span class="job-count">5,200+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=finance" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-chart-line"></i></div>
+                    <h4>Finance</h4>
+                    <span class="job-count">8,100+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=healthcare" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h4>Healthcare</h4>
+                    <span class="job-count">6,700+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=education" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h4>Education</h4>
+                    <span class="job-count">4,300+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=design" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h4>Design</h4>
+                    <span class="job-count">3,900+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=sales" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-handshake"></i></div>
+                    <h4>Sales</h4>
+                    <span class="job-count">7,400+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=hr" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-users"></i></div>
+                    <h4>HR</h4>
+                    <span class="job-count">2,800+ Jobs</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Level Section -->
+    <section class="experience-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Experience Level</span>
+                <h2>Jobs for <span class="gradient-text">Every Level</span></h2>
+                <p>From freshers to senior professionals, find your perfect match</p>
+            </div>
+            <div class="experience-cards">
+                <div class="exp-card glass-card freshers-card">
+                    <div class="exp-badge">Most Popular</div>
+                    <div class="exp-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Freshers</h3>
+                    <p>0-1 Years Experience</p>
+                    <ul class="exp-features">
+                        <li><i class="fas fa-check"></i> Entry level positions</li>
+                        <li><i class="fas fa-check"></i> Training programs</li>
+                        <li><i class="fas fa-check"></i> Internship to full-time</li>
+                        <li><i class="fas fa-check"></i> Campus placements</li>
+                    </ul>
+                    <a href="jobs.html?experience=fresher" class="btn btn-primary"><span>Browse Fresher Jobs</span><i
+                            class="fas fa-arrow-right"></i></a>
+                    <span class="job-tag">15,000+ Openings</span>
+                </div>
+                <div class="exp-card glass-card mid-card">
+                    <div class="exp-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Mid-Level</h3>
+                    <p>2-5 Years Experience</p>
+                    <ul class="exp-features">
+                        <li><i class="fas fa-check"></i> Growth opportunities</li>
+                        <li><i class="fas fa-check"></i> Leadership roles</li>
+                        <li><i class="fas fa-check"></i> Better packages</li>
+                        <li><i class="fas fa-check"></i> Skill development</li>
+                    </ul>
+                    <a href="jobs.html?experience=mid" class="btn btn-outline"><span>Browse Mid-Level Jobs</span><i
+                            class="fas fa-arrow-right"></i></a>
+                    <span class="job-tag">20,000+ Openings</span>
+                </div>
+                <div class="exp-card glass-card senior-card">
+                    <div class="exp-icon"><i class="fas fa-crown"></i></div>
+                    <h3>Senior Level</h3>
+                    <p>5+ Years Experience</p>
+                    <ul class="exp-features">
+                        <li><i class="fas fa-check"></i> Executive positions</li>
+                        <li><i class="fas fa-check"></i> Management roles</li>
+                        <li><i class="fas fa-check"></i> Premium salaries</li>
+                        <li><i class="fas fa-check"></i> Strategic roles</li>
+                    </ul>
+                    <a href="jobs.html?experience=senior" class="btn btn-outline"><span>Browse Senior Jobs</span><i
+                            class="fas fa-arrow-right"></i></a>
+                    <span class="job-tag">10,000+ Openings</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs -->
+    <section class="featured-jobs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hot Jobs</span>
+                <h2>Featured <span class="gradient-text">Opportunities</span></h2>
+                <p>Top companies are hiring now. Don't miss out!</p>
+            </div>
+            <div class="jobs-grid" id="featuredJobsGrid"></div>
+            <div class="view-all-btn">
+                <a href="jobs.html" class="btn btn-outline btn-lg">View All Jobs <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Process</span>
+                <h2>How It <span class="gradient-text">Works</span></h2>
+                <p>Get hired in 4 simple steps</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon gradient-bg"><i class="fas fa-user-plus"></i></div>
+                    <h3>Create Account</h3>
+                    <p>Sign up and complete your profile with skills and experience</p>
+                </div>
+                <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon gradient-bg"><i class="fas fa-file-upload"></i></div>
+                    <h3>Upload Resume</h3>
+                    <p>Add your resume and let our AI match you with jobs</p>
+                </div>
+                <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon gradient-bg"><i class="fas fa-search"></i></div>
+                    <h3>Find Jobs</h3>
+                    <p>Browse and apply to jobs that match your profile</p>
+                </div>
+                <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon gradient-bg"><i class="fas fa-handshake"></i></div>
+                    <h3>Get Hired</h3>
+                    <p>Interview with top companies and land your dream job</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content glass-card">
+                <div class="cta-text">
+                    <h2>Ready to Find Your <span class="gradient-text">Dream Job?</span></h2>
+                    <p>Join millions of job seekers who trust Hurry Bloom</p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="register.html" class="btn btn-primary btn-lg"><i class="fas fa-rocket"></i> Get Started
+                        Free</a>
+                    <a href="jobs.html" class="btn btn-outline btn-lg"><i class="fas fa-search"></i> Browse Jobs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                        <span>Hurry<span class="highlight">Bloom</span></span>
+                    </a>
+                    <p>Your trusted partner in finding the perfect career opportunity.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>For Job Seekers</h4>
+                    <ul>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="categories.html">Job Categories</a></li>
+                        <li><a href="dashboard.html">Upload Resume</a></li>
+                        <li><a href="experts.html">Career Advice</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>For Employers</h4>
+                    <ul>
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Pricing Plans</a></li>
+                        <li><a href="#">Recruitment Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="helpdesk.html">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hurry Bloom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

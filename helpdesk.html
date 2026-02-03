@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hurry Bloom Help Center - Get support and answers to your questions">
+    <title>Helpdesk - Hurry Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                <span>Hurry<span class="highlight">Bloom</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Browse Jobs</a>
+                <a href="categories.html">Categories</a>
+                <a href="helpdesk.html" class="active">Helpdesk</a>
+                <a href="experts.html">Talk to Expert</a>
+            </div>
+            <div class="nav-auth" id="authButtons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="nav-user" id="userMenu" style="display: none;">
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User"
+                            class="user-avatar">
+                        <span id="userName">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="index.html">Home</a>
+            <a href="jobs.html">Browse Jobs</a>
+            <a href="categories.html">Categories</a>
+            <a href="helpdesk.html" class="active">Helpdesk</a>
+            <a href="experts.html">Talk to Expert</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero -->
+        <section class="helpdesk-hero">
+            <div class="container">
+                <span class="section-tag">Help Center</span>
+                <h1>How Can We <span class="gradient-text">Help You?</span></h1>
+                <p style="color: var(--text-secondary); margin-bottom: 32px;">Search for answers or browse our help
+                    categories</p>
+                <div class="helpdesk-search">
+                    <div class="search-input">
+                        <input type="text" class="form-control" placeholder="Search for help..." id="helpSearch"
+                            style="flex: 1;">
+                        <button class="btn btn-primary"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Help Categories -->
+        <section style="padding: 0 0 80px;">
+            <div class="container">
+                <div class="help-categories">
+                    <div class="help-category glass-card">
+                        <i class="fas fa-user-circle"></i>
+                        <h4>Account</h4>
+                        <p>Profile, settings, password</p>
+                    </div>
+                    <div class="help-category glass-card">
+                        <i class="fas fa-file-upload"></i>
+                        <h4>Resume</h4>
+                        <p>Upload, format, tips</p>
+                    </div>
+                    <div class="help-category glass-card">
+                        <i class="fas fa-search"></i>
+                        <h4>Job Search</h4>
+                        <p>Filters, alerts, applications</p>
+                    </div>
+                    <div class="help-category glass-card">
+                        <i class="fas fa-video"></i>
+                        <h4>Video Interview</h4>
+                        <p>Setup, troubleshooting</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs -->
+        <section style="padding: 0 0 80px;">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+                </div>
+                <div class="faq-section">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How do I create an account?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Creating an account is easy! Click on the "Register" button in the top navigation, fill in
+                            your details including name, email, phone number, and password. After submitting, you'll be
+                            logged in automatically and can start exploring job opportunities.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How do I upload my resume?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Go to your Dashboard and click on "Resume" in the sidebar. You can drag and drop your resume
+                            file or click "Browse Files" to select it. We support PDF, DOC, and DOCX formats up to 5MB
+                            in size.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How do I apply for a job?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Browse jobs using our search page, click on a job that interests you, and hit the "Apply
+                            Now" button. Make sure your profile and resume are up to date before applying. You can track
+                            your applications from your dashboard.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How does video interview work?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Our built-in video call feature allows you to have interviews directly on the platform. Go
+                            to Dashboard > Video Call, allow camera and microphone access, and you're ready. Make sure
+                            to test your setup before the actual interview.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How can I talk to a career expert?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Visit our "Talk to Expert" page to browse available career counselors. You can book sessions
+                            for resume review, mock interviews, career guidance, and more. Each expert has their profile
+                            with specialization and ratings.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Is Hurry Bloom free to use?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Yes! Hurry Bloom is completely free for job seekers. You can create an account, upload
+                            resume, search and apply for jobs, and use video interview features at no cost. Expert
+                            consultation sessions may have a fee.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How do I delete my account?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Go to Dashboard > Settings > Profile. At the bottom, you'll find the option to delete your
+                            account. Please note that this action is irreversible and all your data will be permanently
+                            removed.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Support -->
+        <section style="padding: 0 0 80px;">
+            <div class="container">
+                <div class="contact-support glass-card">
+                    <h2>Still Need Help?</h2>
+                    <p style="color: var(--text-secondary);">Our support team is available 24/7 to assist you</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email Us</span>
+                                <p style="color: var(--text-muted); font-size: 14px;">support@jobconnect.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span>Call Us</span>
+                                <p style="color: var(--text-muted); font-size: 14px;">+91 1800-123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-comments"></i>
+                            <div>
+                                <span>Live Chat</span>
+                                <p style="color: var(--text-muted); font-size: 14px;">Chat with us now</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section style="padding: 0 0 80px;">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Send Us a <span class="gradient-text">Message</span></h2>
+                </div>
+                <div class="glass-card" style="max-width: 700px; margin: 0 auto; padding: 40px;">
+                    <form id="contactForm">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="form-group">
+                                <label>Your Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <select class="form-control" required>
+                                <option value="">Select a topic</option>
+                                <option>Account Issue</option>
+                                <option>Resume Upload Problem</option>
+                                <option>Application Status</option>
+                                <option>Video Interview Help</option>
+                                <option>Payment/Billing</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea class="form-control" rows="5" placeholder="Describe your issue or question..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hurry Bloom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        // Contact form
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you within 24 hours.');
+            e.target.reset();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your Profile - Hurry Bloom">
+    <title>Profile - Hurry Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                <span>Hurry<span class="highlight">Bloom</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Browse Jobs</a>
+                <a href="helpdesk.html">Helpdesk</a>
+            </div>
+            <div class="nav-user" id="userMenu">
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User"
+                            class="user-avatar" id="navAvatar">
+                        <span id="userName">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main style="padding-top: 120px; min-height: 100vh;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 300px 1fr; gap: 32px;">
+                <!-- Sidebar -->
+                <div>
+                    <div class="glass-card" style="padding: 32px; text-align: center;">
+                        <img id="profileAvatar"
+                            src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff&size=200"
+                            alt="Profile"
+                            style="width: 120px; height: 120px; border-radius: 50%; border: 4px solid var(--primary); margin-bottom: 20px;">
+                        <h3 id="profileName">User Name</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">Job Seeker</p>
+                        <div style="display: flex; flex-direction: column; gap: 8px;">
+                            <a href="dashboard.html" class="btn btn-outline"><i class="fas fa-home"></i> Dashboard</a>
+                            <a href="dashboard.html#resume" class="btn btn-outline"><i class="fas fa-file-upload"></i>
+                                Resume</a>
+                            <a href="dashboard.html#applications" class="btn btn-outline"><i
+                                    class="fas fa-file-alt"></i> Applications</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div>
+                    <div class="glass-card" style="padding: 32px; margin-bottom: 24px;">
+                        <h2 style="margin-bottom: 24px;">Profile Settings</h2>
+                        <form id="profileForm">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                                <div class="form-group">
+                                    <label>Full Name</label>
+                                    <input type="text" id="inputName" class="form-control" placeholder="Your full name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address</label>
+                                    <input type="email" id="inputEmail" class="form-control" placeholder="Your email"
+                                        readonly style="opacity: 0.7;">
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" id="inputPhone" class="form-control"
+                                        placeholder="Your phone number">
+                                </div>
+                                <div class="form-group">
+                                    <label>Location</label>
+                                    <input type="text" id="inputLocation" class="form-control"
+                                        placeholder="City, State">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Headline</label>
+                                <input type="text" id="inputHeadline" class="form-control"
+                                    placeholder="e.g., Software Engineer with 5 years experience">
+                            </div>
+                            <div class="form-group">
+                                <label>About</label>
+                                <textarea id="inputAbout" class="form-control" rows="4"
+                                    placeholder="Tell us about yourself..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-save"></i> Save Changes
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="glass-card" style="padding: 32px; margin-bottom: 24px;">
+                        <h2 style="margin-bottom: 24px;">Skills</h2>
+                        <div id="skillsList" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;">
+                            <!-- Skills will be added here -->
+                        </div>
+                        <div style="display: flex; gap: 12px;">
+                            <input type="text" id="newSkill" class="form-control" placeholder="Add a skill..."
+                                style="flex: 1;">
+                            <button class="btn btn-primary" id="addSkillBtn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="glass-card" style="padding: 32px; margin-bottom: 24px;">
+                        <h2 style="margin-bottom: 24px;">Experience</h2>
+                        <div id="experienceList" style="margin-bottom: 20px;">
+                            <p style="color: var(--text-muted); text-align: center; padding: 40px;">No experience added
+                                yet</p>
+                        </div>
+                        <button class="btn btn-outline" id="addExpBtn"><i class="fas fa-plus"></i> Add
+                            Experience</button>
+                    </div>
+
+                    <div class="glass-card" style="padding: 32px; margin-bottom: 24px;">
+                        <h2 style="margin-bottom: 24px;">Education</h2>
+                        <div id="educationList" style="margin-bottom: 20px;">
+                            <p style="color: var(--text-muted); text-align: center; padding: 40px;">No education added
+                                yet</p>
+                        </div>
+                        <button class="btn btn-outline" id="addEduBtn"><i class="fas fa-plus"></i> Add
+                            Education</button>
+                    </div>
+
+                    <div class="glass-card" style="padding: 32px;">
+                        <h2 style="margin-bottom: 24px; color: var(--danger);">Danger Zone</h2>
+                        <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                            Once you delete your account, there is no going back. Please be certain.
+                        </p>
+                        <button class="btn" style="background: var(--danger); color: white;" id="deleteAccountBtn">
+                            <i class="fas fa-trash"></i> Delete Account
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" style="margin-top: 80px;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hurry Bloom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Check auth
+        if (!localStorage.getItem('token')) {
+            window.location.href = 'login.html';
+        }
+
+        // Load user data
+        const user = JSON.parse(localStorage.getItem('user') || '{}');
+        const profile = JSON.parse(localStorage.getItem('profile') || '{}');
+
+        document.getElementById('userName').textContent = user.name || 'User';
+        document.getElementById('profileName').textContent = user.name || 'User';
+        document.getElementById('inputName').value = user.name || '';
+        document.getElementById('inputEmail').value = user.email || '';
+        document.getElementById('inputPhone').value = profile.phone || user.phone || '';
+        document.getElementById('inputLocation').value = profile.location || '';
+        document.getElementById('inputHeadline').value = profile.headline || '';
+        document.getElementById('inputAbout').value = profile.about || '';
+
+        const avatarUrl = `https://ui-avatars.com/api/?name=${encodeURIComponent(user.name || 'User')}&background=6366f1&color=fff&size=200`;
+        document.getElementById('profileAvatar').src = avatarUrl;
+        document.getElementById('navAvatar').src = avatarUrl;
+
+        // Skills
+        let skills = JSON.parse(localStorage.getItem('skills') || '[]');
+
+        function renderSkills() {
+            const list = document.getElementById('skillsList');
+            if (skills.length === 0) {
+                list.innerHTML = '<p style="color: var(--text-muted);">No skills added yet</p>';
+                return;
+            }
+            list.innerHTML = skills.map((skill, i) => `
+                <span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(99, 102, 241, 0.1); border-radius: 50px; font-size: 14px;">
+                    ${skill}
+                    <button onclick="removeSkill(${i})" style="background: none; border: none; color: var(--text-muted); cursor: pointer;">&times;</button>
+                </span>
+            `).join('');
+        }
+
+        window.removeSkill = function (index) {
+            skills.splice(index, 1);
+            localStorage.setItem('skills', JSON.stringify(skills));
+            renderSkills();
+        };
+
+        document.getElementById('addSkillBtn').addEventListener('click', () => {
+            const input = document.getElementById('newSkill');
+            if (input.value.trim()) {
+                skills.push(input.value.trim());
+                localStorage.setItem('skills', JSON.stringify(skills));
+                renderSkills();
+                input.value = '';
+            }
+        });
+
+        renderSkills();
+
+        // Profile form
+        document.getElementById('profileForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const updatedProfile = {
+                phone: document.getElementById('inputPhone').value,
+                location: document.getElementById('inputLocation').value,
+                headline: document.getElementById('inputHeadline').value,
+                about: document.getElementById('inputAbout').value
+            };
+
+            const updatedUser = {
+                ...user,
+                name: document.getElementById('inputName').value
+            };
+
+            localStorage.setItem('profile', JSON.stringify(updatedProfile));
+            localStorage.setItem('user', JSON.stringify(updatedUser));
+
+            alert('Profile updated successfully!');
+            window.location.reload();
+        });
+
+        // Delete account
+        document.getElementById('deleteAccountBtn').addEventListener('click', () => {
+            if (confirm('Are you sure you want to delete your account? This action cannot be undone.')) {
+                localStorage.clear();
+                alert('Account deleted successfully.');
+                window.location.href = 'index.html';
+            }
+        });
+
+        // Add experience/education buttons
+        document.getElementById('addExpBtn').addEventListener('click', () => {
+            alert('This feature will allow you to add work experience. Coming soon!');
+        });
+
+        document.getElementById('addEduBtn').addEventListener('click', () => {
+            alert('This feature will allow you to add education details. Coming soon!');
+        });
+
+        // Logout
+        document.getElementById('logoutBtn').addEventListener('click', (e) => {
+            e.preventDefault();
+            localStorage.removeItem('token');
+            localStorage.removeItem('user');
+            window.location.href = 'index.html';
+        });
+
+        // Responsive
+        const style = document.createElement('style');
+        style.textContent = `
+            @media (max-width: 768px) {
+                .container > div[style*="grid-template-columns: 300px"] {
+                    grid-template-columns: 1fr !important;
+                }
+                .glass-card form > div[style*="grid-template-columns: 1fr 1fr"] {
+                    grid-template-columns: 1fr !important;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Job Details - Hurry Bloom">
+    <title>Job Details - Hurry Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                <span>Hurry<span class="highlight">Bloom</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html" class="active">Browse Jobs</a>
+                <a href="categories.html">Categories</a>
+                <a href="helpdesk.html">Helpdesk</a>
+                <a href="experts.html">Talk to Expert</a>
+            </div>
+            <div class="nav-auth" id="authButtons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="nav-user" id="userMenu" style="display: none;">
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User"
+                            class="user-avatar">
+                        <span id="userName">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <main style="padding-top: 100px; min-height: 100vh;">
+        <div class="container">
+            <a href="jobs.html"
+                style="display: inline-flex; align-items: center; gap: 8px; color: var(--text-secondary); margin-bottom: 24px;">
+                <i class="fas fa-arrow-left"></i> Back to Jobs
+            </a>
+
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 32px;">
+                <!-- Main Content -->
+                <div>
+                    <div class="glass-card" style="padding: 32px; margin-bottom: 24px;">
+                        <div style="display: flex; gap: 20px; margin-bottom: 24px;">
+                            <div id="companyLogo"
+                                style="width: 80px; height: 80px; background: var(--gradient-primary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 700; color: white;">
+                                G</div>
+                            <div>
+                                <h1 id="jobTitle" style="font-size: 28px; margin-bottom: 8px;">Senior Software Engineer
+                                </h1>
+                                <p id="companyName" style="font-size: 18px; color: var(--text-secondary);">Google India
+                                </p>
+                            </div>
+                        </div>
+                        <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 24px;">
+                            <span style="display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">
+                                <i class="fas fa-map-marker-alt"></i> <span id="jobLocation">Bangalore</span>
+                            </span>
+                            <span style="display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">
+                                <i class="fas fa-rupee-sign"></i> <span id="jobSalary">₹25 LPA</span>
+                            </span>
+                            <span style="display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">
+                                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img"> <span id="jobType">Full-time</span>
+                            </span>
+                            <span style="display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">
+                                <i class="fas fa-user-tie"></i> <span id="jobExperience">Senior</span>
+                            </span>
+                            <span style="display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">
+                                <i class="fas fa-clock"></i> <span id="jobPosted">2 days ago</span>
+                            </span>
+                        </div>
+                        <div style="display: flex; gap: 12px;">
+                            <button class="btn btn-primary btn-lg" id="applyBtn">
+                                <i class="fas fa-paper-plane"></i> Apply Now
+                            </button>
+                            <button class="btn btn-outline btn-lg" id="saveBtn">
+                                <i class="far fa-heart"></i> Save Job
+                            </button>
+                            <button class="btn btn-outline btn-lg" id="shareBtn">
+                                <i class="fas fa-share-alt"></i> Share
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="glass-card" style="padding: 32px; margin-bottom: 24px;">
+                        <h2 style="margin-bottom: 20px;">Job Description</h2>
+                        <p id="jobDescription" style="color: var(--text-secondary); line-height: 1.8;">
+                            We are looking for experienced software engineers to join our team. You will work on
+                            cutting-edge technology and collaborate with brilliant minds from around the world.
+                        </p>
+                    </div>
+
+                    <div class="glass-card" style="padding: 32px; margin-bottom: 24px;">
+                        <h2 style="margin-bottom: 20px;">Requirements</h2>
+                        <ul id="jobRequirements"
+                            style="color: var(--text-secondary); line-height: 1.8; padding-left: 20px;">
+                            <li>5+ years of experience in software development</li>
+                            <li>Proficiency in Python, Java, or similar languages</li>
+                            <li>Experience with cloud platforms (AWS, GCP, Azure)</li>
+                            <li>Strong problem-solving skills</li>
+                            <li>Excellent communication skills</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card" style="padding: 32px;">
+                        <h2 style="margin-bottom: 20px;">Benefits</h2>
+                        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;">
+                            <div style="display: flex; align-items: center; gap: 12px; color: var(--text-secondary);">
+                                <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                                <span>Health Insurance</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 12px; color: var(--text-secondary);">
+                                <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                                <span>Flexible Work Hours</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 12px; color: var(--text-secondary);">
+                                <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                                <span>Work from Home</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 12px; color: var(--text-secondary);">
+                                <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                                <span>Learning Budget</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 12px; color: var(--text-secondary);">
+                                <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                                <span>Paid Time Off</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 12px; color: var(--text-secondary);">
+                                <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                                <span>Stock Options</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div>
+                    <div class="glass-card" style="padding: 24px; margin-bottom: 24px;">
+                        <h3 style="margin-bottom: 16px;">About Company</h3>
+                        <div style="text-align: center; margin-bottom: 16px;">
+                            <div
+                                style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; color: white; margin: 0 auto 12px;">
+                                G</div>
+                            <h4 id="sidebarCompany">Google India</h4>
+                            <p style="font-size: 14px; color: var(--text-muted);">Technology</p>
+                        </div>
+                        <div
+                            style="display: flex; flex-direction: column; gap: 12px; font-size: 14px; color: var(--text-secondary);">
+                            <div style="display: flex; justify-content: space-between;">
+                                <span>Founded</span>
+                                <span>1998</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span>Employees</span>
+                                <span>150,000+</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span>Industry</span>
+                                <span>Technology</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card" style="padding: 24px; margin-bottom: 24px;">
+                        <h3 style="margin-bottom: 16px;">Similar Jobs</h3>
+                        <div id="similarJobs" style="display: flex; flex-direction: column; gap: 16px;">
+                            <!-- Filled dynamically -->
+                        </div>
+                    </div>
+
+                    <div class="glass-card" style="padding: 24px;">
+                        <h3 style="margin-bottom: 16px;">Need Help?</h3>
+                        <p style="font-size: 14px; color: var(--text-secondary); margin-bottom: 16px;">
+                            Talk to our career experts for interview tips and guidance.
+                        </p>
+                        <a href="experts.html" class="btn btn-outline" style="width: 100%;">
+                            <i class="fas fa-user-tie"></i> Talk to Expert
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Apply Modal -->
+    <div class="modal-overlay" id="applyModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Apply for Job</h2>
+                <button class="modal-close" onclick="closeApplyModal()"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="applyForm">
+                <div class="form-group">
+                    <label>Job Position</label>
+                    <input type="text" class="form-control" id="applyJobTitle" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Your Resume</label>
+                    <div id="resumeStatus"
+                        style="padding: 16px; background: var(--bg-glass); border-radius: var(--radius-md);">
+                        <p style="color: var(--text-muted);">Checking resume...</p>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Cover Letter (Optional)</label>
+                    <textarea class="form-control" rows="4"
+                        placeholder="Tell the employer why you're a great fit..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                    <i class="fas fa-paper-plane"></i> Submit Application
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer" style="margin-top: 80px;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hurry Bloom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Sample job data
+        const jobs = [
+            { id: 1, title: 'Senior Software Engineer', company: 'Google India', logo: 'G', location: 'Bangalore', salary: 2500000, type: 'Full-time', experience: 'Senior (5+ years)', category: 'it', description: 'We are looking for experienced software engineers to join our team. You will work on cutting-edge technology and collaborate with brilliant minds from around the world.', requirements: ['5+ years of experience in software development', 'Proficiency in Python, Java, or similar languages', 'Experience with cloud platforms (AWS, GCP, Azure)', 'Strong problem-solving skills', 'Excellent communication skills'], postedDays: 2 },
+            { id: 2, title: 'Product Manager', company: 'Amazon', logo: 'A', location: 'Hyderabad', salary: 1800000, type: 'Full-time', experience: 'Mid-Level (3-5 years)', category: 'it', description: 'Lead product development for our e-commerce platform. Define product strategy, work with engineering teams, and drive user-centric innovation.', requirements: ['3+ years product management experience', 'Strong analytical skills', 'Experience with agile methodologies', 'Excellent stakeholder management'], postedDays: 5 },
+            { id: 3, title: 'Data Analyst', company: 'Flipkart', logo: 'F', location: 'Mumbai', salary: 1200000, type: 'Full-time', experience: 'Fresher (0-1 years)', category: 'it', description: 'Entry level position for data enthusiasts. Analyze business data, create reports, and derive insights to drive decision making.', requirements: ['Bachelor\'s degree in relevant field', 'Knowledge of SQL and Python', 'Strong Excel skills', 'Good analytical mindset'], postedDays: 1 },
+            { id: 4, title: 'UI/UX Designer', company: 'Razorpay', logo: 'R', location: 'Bangalore', salary: 1500000, type: 'Remote', experience: 'Mid-Level (2-4 years)', category: 'design', description: 'Design beautiful and intuitive user interfaces for our fintech products. Create wireframes, prototypes, and final designs.', requirements: ['2+ years UI/UX experience', 'Proficiency in Figma, Adobe XD', 'Understanding of design systems', 'Portfolio showcasing previous work'], postedDays: 3 }
+        ];
+
+        // Get job ID from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const jobId = parseInt(urlParams.get('id')) || 1;
+
+        // Find job
+        const job = jobs.find(j => j.id === jobId) || jobs[0];
+
+        // Populate page
+        document.getElementById('companyLogo').textContent = job.logo;
+        document.getElementById('jobTitle').textContent = job.title;
+        document.getElementById('companyName').textContent = job.company;
+        document.getElementById('jobLocation').textContent = job.location;
+        document.getElementById('jobSalary').textContent = `₹${(job.salary / 100000).toFixed(0)} LPA`;
+        document.getElementById('jobType').textContent = job.type;
+        document.getElementById('jobExperience').textContent = job.experience;
+        document.getElementById('jobPosted').textContent = job.postedDays === 0 ? 'Today' : job.postedDays === 1 ? 'Yesterday' : `${job.postedDays} days ago`;
+        document.getElementById('jobDescription').textContent = job.description;
+        document.getElementById('jobRequirements').innerHTML = job.requirements.map(r => `<li>${r}</li>`).join('');
+        document.getElementById('sidebarCompany').textContent = job.company;
+        document.getElementById('applyJobTitle').value = job.title;
+        document.title = `${job.title} at ${job.company} - Hurry Bloom`;
+
+        // Similar jobs
+        const similarJobs = jobs.filter(j => j.id !== jobId).slice(0, 3);
+        document.getElementById('similarJobs').innerHTML = similarJobs.map(j => `
+            <a href="job-detail.html?id=${j.id}" style="display: flex; gap: 12px; padding: 12px; background: var(--bg-glass); border-radius: var(--radius-md);">
+                <div style="width: 40px; height: 40px; background: var(--gradient-primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; color: white;">${j.logo}</div>
+                <div>
+                    <h4 style="font-size: 14px;">${j.title}</h4>
+                    <p style="font-size: 12px; color: var(--text-muted);">${j.company}</p>
+                </div>
+            </a>
+        `).join('');
+
+        // Apply button
+        document.getElementById('applyBtn').addEventListener('click', () => {
+            if (!localStorage.getItem('token')) {
+                alert('Please login to apply');
+                window.location.href = 'login.html';
+                return;
+            }
+            const resume = localStorage.getItem('resume');
+            if (resume) {
+                const r = JSON.parse(resume);
+                document.getElementById('resumeStatus').innerHTML = `
+                    <div style="display: flex; align-items: center; gap: 12px;">
+                        <i class="fas fa-file-pdf" style="font-size: 24px; color: #ef4444;"></i>
+                        <div>
+                            <p style="font-weight: 600;">${r.name}</p>
+                            <p style="font-size: 12px; color: var(--text-muted);">${(r.size / 1024 / 1024).toFixed(2)} MB</p>
+                        </div>
+                    </div>
+                `;
+            } else {
+                document.getElementById('resumeStatus').innerHTML = `
+                    <div style="text-align: center;">
+                        <p style="color: var(--warning); margin-bottom: 8px;"><i class="fas fa-exclamation-triangle"></i> No resume uploaded</p>
+                        <a href="dashboard.html#resume" class="btn btn-outline btn-sm">Upload Resume</a>
+                    </div>
+                `;
+            }
+            document.getElementById('applyModal').classList.add('active');
+        });
+
+        function closeApplyModal() {
+            document.getElementById('applyModal').classList.remove('active');
+        }
+
+        document.getElementById('applyModal').addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) closeApplyModal();
+        });
+
+        document.getElementById('applyForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Application submitted successfully! You can track your application in your dashboard.');
+            closeApplyModal();
+        });
+
+        // Save button
+        document.getElementById('saveBtn').addEventListener('click', function () {
+            if (!localStorage.getItem('token')) {
+                alert('Please login to save jobs');
+                return;
+            }
+            this.innerHTML = '<i class="fas fa-heart" style="color: #ef4444;"></i> Saved';
+            this.disabled = true;
+        });
+
+        // Share button
+        document.getElementById('shareBtn').addEventListener('click', () => {
+            if (navigator.share) {
+                navigator.share({
+                    title: `${job.title} at ${job.company}`,
+                    text: `Check out this job opportunity: ${job.title} at ${job.company}`,
+                    url: window.location.href
+                });
+            } else {
+                navigator.clipboard.writeText(window.location.href);
+                alert('Link copied to clipboard!');
+            }
+        });
+
+        // Responsive grid
+        const style = document.createElement('style');
+        style.textContent = `
+            @media (max-width: 768px) {
+                .container > div[style*="grid-template-columns: 2fr 1fr"] {
+                    grid-template-columns: 1fr !important;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>

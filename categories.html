@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Job Categories - Find jobs by industry at Hurry Bloom">
+    <title>Job Categories - Hurry Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                <span>Hurry<span class="highlight">Bloom</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Browse Jobs</a>
+                <a href="categories.html" class="active">Categories</a>
+                <a href="helpdesk.html">Helpdesk</a>
+                <a href="experts.html">Talk to Expert</a>
+            </div>
+            <div class="nav-auth" id="authButtons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="nav-user" id="userMenu" style="display: none;">
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User"
+                            class="user-avatar">
+                        <span id="userName">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="index.html">Home</a>
+            <a href="jobs.html">Browse Jobs</a>
+            <a href="categories.html" class="active">Categories</a>
+            <a href="helpdesk.html">Helpdesk</a>
+            <a href="experts.html">Talk to Expert</a>
+        </div>
+    </div>
+
+    <main style="padding-top: 120px; min-height: 100vh;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Categories</span>
+                <h1>Browse by <span class="gradient-text">Industry</span></h1>
+                <p>Explore job opportunities across various industries and sectors</p>
+            </div>
+
+            <!-- Industry Categories -->
+            <div class="categories-grid" style="margin-bottom: 60px;">
+                <a href="jobs.html?category=it" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h4>IT & Software</h4>
+                    <span class="job-count">12,500+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=marketing" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h4>Marketing</h4>
+                    <span class="job-count">5,200+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=finance" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-chart-line"></i></div>
+                    <h4>Finance & Banking</h4>
+                    <span class="job-count">8,100+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=healthcare" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h4>Healthcare</h4>
+                    <span class="job-count">6,700+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=education" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h4>Education</h4>
+                    <span class="job-count">4,300+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=design" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h4>Design & Creative</h4>
+                    <span class="job-count">3,900+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=sales" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-handshake"></i></div>
+                    <h4>Sales & BD</h4>
+                    <span class="job-count">7,400+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=hr" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-users"></i></div>
+                    <h4>HR & Recruitment</h4>
+                    <span class="job-count">2,800+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=engineering" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-cogs"></i></div>
+                    <h4>Engineering</h4>
+                    <span class="job-count">5,600+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=legal" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-balance-scale"></i></div>
+                    <h4>Legal</h4>
+                    <span class="job-count">1,200+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=operations" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-truck"></i></div>
+                    <h4>Operations & Logistics</h4>
+                    <span class="job-count">3,500+ Jobs</span>
+                </a>
+                <a href="jobs.html?category=customer" class="category-card glass-card">
+                    <div class="category-icon"><i class="fas fa-headset"></i></div>
+                    <h4>Customer Service</h4>
+                    <span class="job-count">4,200+ Jobs</span>
+                </a>
+            </div>
+
+            <!-- Job Types -->
+            <div class="section-header">
+                <h2>Browse by <span class="gradient-text">Job Type</span></h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; margin-bottom: 60px;">
+                <a href="jobs.html?type=full-time" class="glass-card"
+                    style="padding: 32px; text-align: center; transition: var(--transition);">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-building" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Full-time</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">35,000+ Jobs</p>
+                </a>
+                <a href="jobs.html?type=part-time" class="glass-card"
+                    style="padding: 32px; text-align: center; transition: var(--transition);">
+                    <div
+                        style="width: 60px; height: 60px; background: linear-gradient(135deg, #10b981 0%, #06b6d4 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-clock" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Part-time</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">8,500+ Jobs</p>
+                </a>
+                <a href="jobs.html?type=remote" class="glass-card"
+                    style="padding: 32px; text-align: center; transition: var(--transition);">
+                    <div
+                        style="width: 60px; height: 60px; background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-home" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Remote</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">12,300+ Jobs</p>
+                </a>
+                <a href="jobs.html?type=internship" class="glass-card"
+                    style="padding: 32px; text-align: center; transition: var(--transition);">
+                    <div
+                        style="width: 60px; height: 60px; background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-user-graduate" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Internship</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">5,600+ Jobs</p>
+                </a>
+                <a href="jobs.html?type=contract" class="glass-card"
+                    style="padding: 32px; text-align: center; transition: var(--transition);">
+                    <div
+                        style="width: 60px; height: 60px; background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-file-contract" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Contract</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">3,200+ Jobs</p>
+                </a>
+            </div>
+
+            <!-- Top Locations -->
+            <div class="section-header">
+                <h2>Top <span class="gradient-text">Locations</span></h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px;">
+                <a href="jobs.html?location=bangalore" class="glass-card" style="padding: 24px; text-align: center;">
+                    <h4>Bangalore</h4>
+                    <p style="font-size: 13px; color: var(--text-muted);">15,000+ Jobs</p>
+                </a>
+                <a href="jobs.html?location=mumbai" class="glass-card" style="padding: 24px; text-align: center;">
+                    <h4>Mumbai</h4>
+                    <p style="font-size: 13px; color: var(--text-muted);">12,000+ Jobs</p>
+                </a>
+                <a href="jobs.html?location=delhi" class="glass-card" style="padding: 24px; text-align: center;">
+                    <h4>Delhi NCR</h4>
+                    <p style="font-size: 13px; color: var(--text-muted);">10,500+ Jobs</p>
+                </a>
+                <a href="jobs.html?location=hyderabad" class="glass-card" style="padding: 24px; text-align: center;">
+                    <h4>Hyderabad</h4>
+                    <p style="font-size: 13px; color: var(--text-muted);">8,200+ Jobs</p>
+                </a>
+                <a href="jobs.html?location=pune" class="glass-card" style="padding: 24px; text-align: center;">
+                    <h4>Pune</h4>
+                    <p style="font-size: 13px; color: var(--text-muted);">6,800+ Jobs</p>
+                </a>
+                <a href="jobs.html?location=chennai" class="glass-card" style="padding: 24px; text-align: center;">
+                    <h4>Chennai</h4>
+                    <p style="font-size: 13px; color: var(--text-muted);">5,500+ Jobs</p>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" style="margin-top: 80px;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hurry Bloom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Responsive styles
+        const style = document.createElement('style');
+        style.textContent = `
+            .glass-card:hover { transform: translateY(-4px); border-color: var(--primary); }
+            @media (max-width: 1024px) {
+                div[style*="grid-template-columns: repeat(5"] { grid-template-columns: repeat(3, 1fr) !important; }
+                div[style*="grid-template-columns: repeat(6"] { grid-template-columns: repeat(3, 1fr) !important; }
+            }
+            @media (max-width: 768px) {
+                div[style*="grid-template-columns: repeat(5"] { grid-template-columns: repeat(2, 1fr) !important; }
+                div[style*="grid-template-columns: repeat(6"] { grid-template-columns: repeat(2, 1fr) !important; }
+            }
+            @media (max-width: 480px) {
+                div[style*="grid-template-columns: repeat(5"] { grid-template-columns: 1fr !important; }
+                div[style*="grid-template-columns: repeat(6"] { grid-template-columns: 1fr !important; }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>

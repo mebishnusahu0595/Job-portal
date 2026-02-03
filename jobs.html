@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Jobs - Find your perfect job opportunity at Hurry Bloom">
+    <title>Browse Jobs - Hurry Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                <span>Hurry<span class="highlight">Bloom</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html" class="active">Browse Jobs</a>
+                <a href="categories.html">Categories</a>
+                <a href="helpdesk.html">Helpdesk</a>
+                <a href="experts.html">Talk to Expert</a>
+            </div>
+            <div class="nav-auth" id="authButtons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="nav-user" id="userMenu" style="display: none;">
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User"
+                            class="user-avatar">
+                        <span id="userName">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="index.html">Home</a>
+            <a href="jobs.html" class="active">Browse Jobs</a>
+            <a href="categories.html">Categories</a>
+            <a href="helpdesk.html">Helpdesk</a>
+            <a href="experts.html">Talk to Expert</a>
+            <div class="mobile-auth">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+        </div>
+    </div>
+
+    <main style="padding-top: 100px; min-height: 100vh;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 40px;">
+                <h1>Find Your <span class="gradient-text">Perfect Job</span></h1>
+                <p>Explore thousands of job opportunities from top companies</p>
+            </div>
+
+            <!-- Search & Filters -->
+            <div class="glass-card" style="padding: 24px; margin-bottom: 32px;">
+                <div class="search-box" style="margin-bottom: 24px;">
+                    <div class="search-field">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Job title, keywords..." id="filterKeyword">
+                    </div>
+                    <div class="search-divider"></div>
+                    <div class="search-field">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" placeholder="Location" id="filterLocation">
+                    </div>
+                    <div class="search-divider"></div>
+                    <div class="search-field">
+                        <i class="fas fa-rupee-sign"></i>
+                        <select id="filterSalary">
+                            <option value="">All Salaries</option>
+                            <option value="0-3">0 - 3 LPA</option>
+                            <option value="3-6">3 - 6 LPA</option>
+                            <option value="6-10">6 - 10 LPA</option>
+                            <option value="10-15">10 - 15 LPA</option>
+                            <option value="15+">15+ LPA</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" id="applyFilters">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+                </div>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                    <select id="filterExperience" class="form-control" style="width: auto; padding: 10px 16px;">
+                        <option value="">All Experience</option>
+                        <option value="fresher">Fresher (0-1 yr)</option>
+                        <option value="mid">Mid Level (2-5 yr)</option>
+                        <option value="senior">Senior (5+ yr)</option>
+                    </select>
+                    <select id="filterType" class="form-control" style="width: auto; padding: 10px 16px;">
+                        <option value="">All Types</option>
+                        <option value="full-time">Full-time</option>
+                        <option value="part-time">Part-time</option>
+                        <option value="remote">Remote</option>
+                        <option value="internship">Internship</option>
+                        <option value="contract">Contract</option>
+                    </select>
+                    <select id="filterCategory" class="form-control" style="width: auto; padding: 10px 16px;">
+                        <option value="">All Categories</option>
+                        <option value="it">IT & Software</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="finance">Finance</option>
+                        <option value="healthcare">Healthcare</option>
+                        <option value="education">Education</option>
+                        <option value="design">Design</option>
+                        <option value="sales">Sales</option>
+                        <option value="hr">HR</option>
+                    </select>
+                    <button class="btn btn-outline" id="clearFilters">
+                        <i class="fas fa-times"></i> Clear Filters
+                    </button>
+                </div>
+            </div>
+
+            <!-- Results -->
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                <p style="color: var(--text-secondary);">Showing <span id="jobCount">0</span> jobs</p>
+                <select id="sortBy" class="form-control" style="width: auto; padding: 10px 16px;">
+                    <option value="relevant">Most Relevant</option>
+                    <option value="recent">Most Recent</option>
+                    <option value="salary-high">Highest Salary</option>
+                    <option value="salary-low">Lowest Salary</option>
+                </select>
+            </div>
+
+            <div class="jobs-grid" id="jobsGrid"></div>
+
+            <!-- Pagination -->
+            <div style="display: flex; justify-content: center; gap: 8px; margin-top: 48px;" id="pagination"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hurry Bloom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // State management
+        let allJobs = [];
+        let filteredJobs = [];
+        let currentPage = 1;
+        let isLoading = false;
+        let useArbeitnow = true;
+
+        // sampleJobs is defined in main.js - no need to redeclare
+
+        function formatSalary(salary) {
+            return `₹${(salary / 100000).toFixed(1)} LPA`;
+        }
+
+        function formatDate(date) {
+            if (typeof date === 'number') {
+                // Unix timestamp from Arbeitnow
+                date = new Date(date * 1000);
+            }
+            const days = Math.floor((new Date() - date) / (1000 * 60 * 60 * 24));
+            if (days === 0) return 'Today';
+            if (days === 1) return 'Yesterday';
+            if (days < 7) return `${days} days ago`;
+            return `${Math.floor(days / 7)} weeks ago`;
+        }
+
+        function showLoading() {
+            const grid = document.getElementById('jobsGrid');
+            grid.innerHTML = `
+                <div class="glass-card" style="padding: 60px; text-align: center; grid-column: 1 / -1;">
+                    <i class="fas fa-spinner fa-spin" style="font-size: 48px; color: var(--primary); margin-bottom: 16px;"></i>
+                    <h3>Loading Real Jobs...</h3>
+                    <p style="color: var(--text-muted);">Fetching jobs from Arbeitnow API</p>
+                </div>
+            `;
+        }
+
+        async function loadArbeitnowJobs() {
+            if (isLoading) return;
+            isLoading = true;
+            showLoading();
+
+            const keyword = document.getElementById('filterKeyword').value;
+            const location = document.getElementById('filterLocation').value;
+
+            try {
+                const params = { page: currentPage };
+                if (keyword) params.keyword = keyword;
+                if (location) params.location = location;
+
+                const queryString = new URLSearchParams(params).toString();
+                const response = await fetch(`http://localhost:5000/api/arbeitnow/jobs?${queryString}`);
+
+                if (!response.ok) throw new Error('API request failed');
+
+                const data = await response.json();
+                allJobs = data.jobs || [];
+                filteredJobs = [...allJobs];
+                useArbeitnow = true;
+
+                renderArbeitnowJobs(filteredJobs);
+                renderPagination(data.meta);
+
+            } catch (error) {
+                console.error('Failed to load from backend, trying direct Arbeitnow API:', error);
+
+                // Try direct Arbeitnow API as second fallback
+                try {
+                    const directResponse = await fetch('https://www.arbeitnow.com/api/job-board-api');
+                    if (directResponse.ok) {
+                        const directData = await directResponse.json();
+                        allJobs = directData.data || [];
+                        filteredJobs = [...allJobs];
+                        useArbeitnow = true;
+                        renderArbeitnowJobs(filteredJobs);
+                        renderPagination(directData.meta);
+                        return;
+                    }
+                } catch (directError) {
+                    console.error('Direct Arbeitnow API also failed:', directError);
+                }
+
+                // Final fallback to sample jobs
+                allJobs = [...sampleJobs];
+                filteredJobs = [...allJobs];
+                useArbeitnow = false;
+                filterLocalJobs();
+            } finally {
+                isLoading = false;
+            }
+        }
+
+        function renderArbeitnowJobs(jobs) {
+            const grid = document.getElementById('jobsGrid');
+            document.getElementById('jobCount').textContent = jobs.length;
+
+            if (jobs.length === 0) {
+                grid.innerHTML = `
+                    <div class="glass-card" style="padding: 60px; text-align: center; grid-column: 1 / -1;">
+                        <i class="fas fa-search" style="font-size: 48px; color: var(--text-muted); margin-bottom: 16px;"></i>
+                        <h3>No jobs found</h3>
+                        <p style="color: var(--text-muted);">Try adjusting your filters or search terms</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = jobs.map(job => `
+                <div class="job-card glass-card" onclick="window.open('${job.url}', '_blank')" style="cursor: pointer;">
+                    <div class="job-header">
+                        <div class="company-logo">${(job.company_name || 'C').charAt(0).toUpperCase()}</div>
+                        <div class="job-info">
+                            <h3>${job.title || 'Job Title'}</h3>
+                            <span class="company">${job.company_name || 'Company'}</span>
+                        </div>
+                    </div>
+                    <div class="job-tags">
+                        ${job.remote ? '<span class="tag" style="background: var(--success-light); color: var(--success);">🌍 Remote</span>' : ''}
+                        <span class="tag">${job.job_types && job.job_types[0] ? job.job_types[0] : 'Full-time'}</span>
+                        <span class="tag">${job.location || 'Location N/A'}</span>
+                    </div>
+                    <div class="job-meta">
+                        <span><i class="fas fa-building"></i> ${job.company_name || 'Company'}</span>
+                        <span><i class="fas fa-clock"></i> ${formatDate(job.created_at)}</span>
+                    </div>
+                    <div style="margin-top: 12px;">
+                        <a href="${job.url}" target="_blank" class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation();">
+                            <i class="fas fa-external-link-alt"></i> Apply on Arbeitnow
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderLocalJobs(jobs) {
+            const grid = document.getElementById('jobsGrid');
+            document.getElementById('jobCount').textContent = jobs.length;
+
+            if (jobs.length === 0) {
+                grid.innerHTML = '<div class="glass-card" style="padding: 60px; text-align: center; grid-column: 1 / -1;"><i class="fas fa-search" style="font-size: 48px; color: var(--text-muted); margin-bottom: 16px;"></i><h3>No jobs found</h3><p style="color: var(--text-muted);">Try adjusting your filters</p></div>';
+                return;
+            }
+
+            grid.innerHTML = jobs.map(job => `
+                <div class="job-card glass-card" onclick="viewJob(${job.id})">
+                    <div class="job-header">
+                        <div class="company-logo">${job.logo}</div>
+                        <div class="job-info">
+                            <h3>${job.title}</h3>
+                            <span class="company">${job.company}</span>
+                        </div>
+                    </div>
+                    <div class="job-tags">
+                        <span class="tag">${job.type}</span>
+                        <span class="tag">${job.experience === 'fresher' ? 'Fresher' : job.experience === 'mid' ? 'Mid-Level' : 'Senior'}</span>
+                        <span class="tag">${job.location}</span>
+                    </div>
+                    <div class="job-meta">
+                        <span><i class="fas fa-rupee-sign"></i> ${formatSalary(job.salary)}</span>
+                        <span><i class="fas fa-clock"></i> ${formatDate(job.postedDate)}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterLocalJobs() {
+            const keyword = document.getElementById('filterKeyword').value.toLowerCase();
+            const location = document.getElementById('filterLocation').value.toLowerCase();
+            const salary = document.getElementById('filterSalary').value;
+            const experience = document.getElementById('filterExperience').value;
+            const type = document.getElementById('filterType').value;
+            const category = document.getElementById('filterCategory').value;
+
+            filteredJobs = sampleJobs.filter(job => {
+                if (keyword && !job.title.toLowerCase().includes(keyword) && !job.company.toLowerCase().includes(keyword)) return false;
+                if (location && !job.location.toLowerCase().includes(location)) return false;
+                if (experience && job.experience !== experience) return false;
+                if (type && job.type.toLowerCase() !== type) return false;
+                if (category && job.category !== category) return false;
+                if (salary) {
+                    const [min, max] = salary.split('-').map(s => parseInt(s) * 100000);
+                    if (salary === '15+' && job.salary < 1500000) return false;
+                    else if (max && (job.salary < min || job.salary > max)) return false;
+                }
+                return true;
+            });
+
+            sortJobs();
+        }
+
+        function sortJobs() {
+            const sortBy = document.getElementById('sortBy').value;
+
+            if (useArbeitnow) {
+                // Arbeitnow jobs sorting
+                switch (sortBy) {
+                    case 'recent':
+                        filteredJobs.sort((a, b) => (b.created_at || 0) - (a.created_at || 0));
+                        break;
+                }
+                renderArbeitnowJobs(filteredJobs);
+            } else {
+                // Local jobs sorting
+                switch (sortBy) {
+                    case 'recent': filteredJobs.sort((a, b) => b.postedDate - a.postedDate); break;
+                    case 'salary-high': filteredJobs.sort((a, b) => b.salary - a.salary); break;
+                    case 'salary-low': filteredJobs.sort((a, b) => a.salary - b.salary); break;
+                }
+                renderLocalJobs(filteredJobs);
+            }
+        }
+
+        function renderPagination(meta) {
+            const pagination = document.getElementById('pagination');
+            if (!meta || !meta.to) {
+                pagination.innerHTML = '';
+                return;
+            }
+
+            const currentPage = meta.current_page || 1;
+            const lastPage = meta.last_page || 1;
+
+            let html = '';
+
+            // Previous button
+            if (currentPage > 1) {
+                html += `<button class="btn btn-outline" onclick="goToPage(${currentPage - 1})"><i class="fas fa-chevron-left"></i></button>`;
+            }
+
+            // Page numbers
+            for (let i = Math.max(1, currentPage - 2); i <= Math.min(lastPage, currentPage + 2); i++) {
+                html += `<button class="btn ${i === currentPage ? 'btn-primary' : 'btn-outline'}" onclick="goToPage(${i})">${i}</button>`;
+            }
+
+            // Next button
+            if (currentPage < lastPage) {
+                html += `<button class="btn btn-outline" onclick="goToPage(${currentPage + 1})"><i class="fas fa-chevron-right"></i></button>`;
+            }
+
+            pagination.innerHTML = html;
+        }
+
+        function goToPage(page) {
+            currentPage = page;
+            loadArbeitnowJobs();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function viewJob(id) {
+            window.location.href = `job-detail.html?id=${id}`;
+        }
+
+        // Event listeners
+        document.getElementById('applyFilters').addEventListener('click', () => {
+            currentPage = 1;
+            loadArbeitnowJobs();
+        });
+
+        document.getElementById('sortBy').addEventListener('change', sortJobs);
+
+        document.getElementById('clearFilters').addEventListener('click', () => {
+            document.querySelectorAll('#filterKeyword, #filterLocation').forEach(el => el.value = '');
+            document.querySelectorAll('select').forEach(el => el.selectedIndex = 0);
+            currentPage = 1;
+            loadArbeitnowJobs();
+        });
+
+        // Enter key search
+        document.getElementById('filterKeyword').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                currentPage = 1;
+                loadArbeitnowJobs();
+            }
+        });
+
+        document.getElementById('filterLocation').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                currentPage = 1;
+                loadArbeitnowJobs();
+            }
+        });
+
+        // URL params
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('keyword')) document.getElementById('filterKeyword').value = params.get('keyword');
+        if (params.get('location')) document.getElementById('filterLocation').value = params.get('location');
+        if (params.get('salary')) document.getElementById('filterSalary').value = params.get('salary');
+        if (params.get('experience')) document.getElementById('filterExperience').value = params.get('experience');
+        if (params.get('category')) document.getElementById('filterCategory').value = params.get('category');
+
+        // Initial load - fetch from Arbeitnow API
+        loadArbeitnowJobs();
+    </script>
+</body>
+
+</html>

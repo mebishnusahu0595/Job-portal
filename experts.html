@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Talk to Career Experts - Get professional guidance for your career">
+    <title>Talk to Expert - Hurry Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="css/logo2.jpeg" alt="Hurry Bloom" class="logo-img">
+                <span>Hurry<span class="highlight">Bloom</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Browse Jobs</a>
+                <a href="categories.html">Categories</a>
+                <a href="helpdesk.html">Helpdesk</a>
+                <a href="experts.html" class="active">Talk to Expert</a>
+            </div>
+            <div class="nav-auth" id="authButtons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="nav-user" id="userMenu" style="display: none;">
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User"
+                            class="user-avatar">
+                        <span id="userName">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="index.html">Home</a>
+            <a href="jobs.html">Browse Jobs</a>
+            <a href="categories.html">Categories</a>
+            <a href="helpdesk.html">Helpdesk</a>
+            <a href="experts.html" class="active">Talk to Expert</a>
+        </div>
+    </div>
+
+    <main style="padding-top: 120px; min-height: 100vh;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Career Experts</span>
+                <h1>Talk to a <span class="gradient-text">Career Expert</span></h1>
+                <p>Get personalized career guidance from industry professionals</p>
+            </div>
+
+            <!-- Services -->
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-bottom: 60px;">
+                <div class="glass-card" style="padding: 32px; text-align: center;">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-file-alt" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Resume Review</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">Get expert feedback on your resume</p>
+                </div>
+                <div class="glass-card" style="padding: 32px; text-align: center;">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-user-tie" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Mock Interview</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">Practice with real interview questions</p>
+                </div>
+                <div class="glass-card" style="padding: 32px; text-align: center;">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-route" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Career Guidance</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">Plan your career path effectively</p>
+                </div>
+                <div class="glass-card" style="padding: 32px; text-align: center;">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                        <i class="fas fa-chart-line" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h4>Salary Negotiation</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">Learn to negotiate better offers</p>
+                </div>
+            </div>
+
+            <!-- Experts Grid -->
+            <div class="section-header">
+                <h2>Our <span class="gradient-text">Experts</span></h2>
+            </div>
+            <div class="experts-grid">
+                <div class="expert-card glass-card">
+                    <img src="https://ui-avatars.com/api/?name=Rajesh+Kumar&background=6366f1&color=fff&size=200"
+                        alt="Expert" class="expert-avatar">
+                    <h3>Rajesh Kumar</h3>
+                    <span class="role">Senior HR Manager</span>
+                    <p>15+ years in HR & Recruitment at Fortune 500 companies</p>
+                    <div class="expert-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.9) 230 sessions</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="bookSession('Rajesh Kumar')">
+                        <i class="fas fa-calendar"></i> Book Session - ₹999
+                    </button>
+                </div>
+                <div class="expert-card glass-card">
+                    <img src="https://ui-avatars.com/api/?name=Priya+Sharma&background=ec4899&color=fff&size=200"
+                        alt="Expert" class="expert-avatar">
+                    <h3>Priya Sharma</h3>
+                    <span class="role">Tech Recruiter</span>
+                    <p>10+ years hiring for Google, Amazon, Microsoft</p>
+                    <div class="expert-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(4.7) 185 sessions</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="bookSession('Priya Sharma')">
+                        <i class="fas fa-calendar"></i> Book Session - ₹1,299
+                    </button>
+                </div>
+                <div class="expert-card glass-card">
+                    <img src="https://ui-avatars.com/api/?name=Amit+Patel&background=10b981&color=fff&size=200"
+                        alt="Expert" class="expert-avatar">
+                    <h3>Amit Patel</h3>
+                    <span class="role">Career Coach</span>
+                    <p>Ex-McKinsey, Stanford MBA, 500+ career transitions</p>
+                    <div class="expert-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(5.0) 320 sessions</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="bookSession('Amit Patel')">
+                        <i class="fas fa-calendar"></i> Book Session - ₹1,999
+                    </button>
+                </div>
+                <div class="expert-card glass-card">
+                    <img src="https://ui-avatars.com/api/?name=Sneha+Gupta&background=8b5cf6&color=fff&size=200"
+                        alt="Expert" class="expert-avatar">
+                    <h3>Sneha Gupta</h3>
+                    <span class="role">Resume Expert</span>
+                    <p>Reviewed 5000+ resumes, ATS optimization specialist</p>
+                    <div class="expert-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.8) 450 sessions</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="bookSession('Sneha Gupta')">
+                        <i class="fas fa-calendar"></i> Book Session - ₹799
+                    </button>
+                </div>
+                <div class="expert-card glass-card">
+                    <img src="https://ui-avatars.com/api/?name=Vikram+Singh&background=f59e0b&color=fff&size=200"
+                        alt="Expert" class="expert-avatar">
+                    <h3>Vikram Singh</h3>
+                    <span class="role">Interview Coach</span>
+                    <p>Conducted 1000+ interviews at top startups</p>
+                    <div class="expert-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(4.6) 275 sessions</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="bookSession('Vikram Singh')">
+                        <i class="fas fa-calendar"></i> Book Session - ₹899
+                    </button>
+                </div>
+                <div class="expert-card glass-card">
+                    <img src="https://ui-avatars.com/api/?name=Neha+Verma&background=ef4444&color=fff&size=200"
+                        alt="Expert" class="expert-avatar">
+                    <h3>Neha Verma</h3>
+                    <span class="role">Salary Negotiation Expert</span>
+                    <p>Helped candidates negotiate 30%+ salary increases</p>
+                    <div class="expert-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.9) 190 sessions</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="bookSession('Neha Verma')">
+                        <i class="fas fa-calendar"></i> Book Session - ₹1,499
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Book Session</h2>
+                <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Expert</label>
+                    <input type="text" class="form-control" id="expertName" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Select Date</label>
+                    <input type="date" class="form-control" id="sessionDate" required>
+                </div>
+                <div class="form-group">
+                    <label>Select Time</label>
+                    <select class="form-control" id="sessionTime" required>
+                        <option value="">Choose a time slot</option>
+                        <option>10:00 AM - 11:00 AM</option>
+                        <option>11:00 AM - 12:00 PM</option>
+                        <option>2:00 PM - 3:00 PM</option>
+                        <option>3:00 PM - 4:00 PM</option>
+                        <option>5:00 PM - 6:00 PM</option>
+                        <option>7:00 PM - 8:00 PM</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Session Type</label>
+                    <select class="form-control" required>
+                        <option>Resume Review</option>
+                        <option>Mock Interview</option>
+                        <option>Career Guidance</option>
+                        <option>Salary Negotiation</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Your Message (Optional)</label>
+                    <textarea class="form-control" rows="3"
+                        placeholder="Tell the expert about your goals..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                    <i class="fas fa-check"></i> Confirm Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer" style="margin-top: 80px;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hurry Bloom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Set min date to today
+        document.getElementById('sessionDate').min = new Date().toISOString().split('T')[0];
+
+        function bookSession(expertName) {
+            if (!localStorage.getItem('token')) {
+                alert('Please login to book a session');
+                window.location.href = 'login.html';
+                return;
+            }
+            document.getElementById('expertName').value = expertName;
+            document.getElementById('bookingModal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('bookingModal').classList.remove('active');
+        }
+
+        document.getElementById('bookingModal').addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) closeModal();
+        });
+
+        document.getElementById('bookingForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Session booked successfully! You will receive a confirmation email shortly.');
+            closeModal();
+            e.target.reset();
+        });
+
+        // Responsive services grid
+        const style = document.createElement('style');
+        style.textContent = `
+            @media (max-width: 1024px) {
+                .container > div[style*="grid-template-columns: repeat(4"] {
+                    grid-template-columns: repeat(2, 1fr) !important;
+                }
+            }
+            @media (max-width: 480px) {
+                .container > div[style*="grid-template-columns: repeat(4"] {
+                    grid-template-columns: 1fr !important;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>
